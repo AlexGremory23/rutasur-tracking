@@ -1,0 +1,9 @@
+[project]
+name = "rutasur-tracking"
+version = "0.1.0"
+description = "API de rastreo de envíos de RutaSur Courier (caso ficticio del curso)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,40 @@
+{
+  "LIM-48213": {
+    "codigo": "LIM-48213",
+    "estado": "Registrado",
+    "distrito": "Miraflores",
+    "historial": [
+      {"estado": "Registrado", "fecha": "2026-12-09T09:15:00-05:00"}
+    ]
+  },
+  "LIM-50112": {
+    "codigo": "LIM-50112",
+    "estado": "En almacén",
+    "distrito": "San Juan de Lurigancho",
+    "historial": [
+      {"estado": "Registrado", "fecha": "2026-12-08T16:40:00-05:00"},
+      {"estado": "En almacén", "fecha": "2026-12-09T07:05:00-05:00"}
+    ]
+  },
+  "AQP-10577": {
+    "codigo": "AQP-10577",
+    "estado": "En ruta",
+    "distrito": "Cayma",
+    "historial": [
+      {"estado": "Registrado", "fecha": "2026-12-07T11:20:00-05:00"},
+      {"estado": "En almacén", "fecha": "2026-12-08T08:00:00-05:00"},
+      {"estado": "En ruta", "fecha": "2026-12-09T08:30:00-05:00"}
+    ]
+  },
+  "TRU-20931": {
+    "codigo": "TRU-20931",
+    "estado": "Entregado",
+    "distrito": "Víctor Larco Herrera",
+    "historial": [
+      {"estado": "Registrado", "fecha": "2026-12-05T10:00:00-05:00"},
+      {"estado": "En almacén", "fecha": "2026-12-06T09:10:00-05:00"},
+      {"estado": "En ruta", "fecha": "2026-12-07T08:45:00-05:00"},
+      {"estado": "Entregado", "fecha": "2026-12-07T13:20:00-05:00"}
+    ]
+  }
+}
